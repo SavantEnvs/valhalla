@@ -1,0 +1,9 @@
+project: savantenvs/valhalla
+target: fuzz_graphtile
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_graphtile/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_graphtile
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/valhalla
+target: fuzz_polyline
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_polyline/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_polyline
+    libfuzzer: true
+    timeout: 5
